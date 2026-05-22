@@ -1,7 +1,8 @@
 from ultralytics import YOLO
 import cv2
 
-model = YOLO("../utils/Cascades/yolo-face.pt")
+model = YOLO("../utils/yolo-face.pt")
+model = YOLO("../utils/jinx.pt")
 
 camera = cv2.VideoCapture(0)
 
